@@ -1,28 +1,26 @@
 # ดาวน์โหลด Esports Prolive
 
-ไฟล์ติดตั้งสำหรับ Windows 10/11 (64 บิต)
+**[ดาวน์โหลดตัวติดตั้งสำหรับ Windows](https://github.com/supawitpdt/esportprolive-download/releases/latest/download/EsportsProlive-Setup.exe)** (Windows 10/11 64 บิต ประมาณ 210 MB)
 
-| โปรแกรม | ใช้ทำอะไร | ดาวน์โหลด |
-| --- | --- | --- |
-| Esports Prolive | โปรแกรมหลัก ควบคุมดราฟ คะแนน และกราฟิกถ่ายทอดสด | [EsportsProlive-Setup.exe](https://github.com/supawitpdt/esportprolive-download/releases/latest/download/EsportsProlive-Setup.exe) |
-| EP Studio | แผง RoV Control ใน OBS (กด F10) | [EP-Studio-OBS-Setup.exe](https://github.com/supawitpdt/esportprolive-download/releases/latest/download/EP-Studio-OBS-Setup.exe) |
+ไฟล์เดียวติดตั้งให้ครบ:
 
-## ติดตั้ง Esports Prolive
+- **Esports Prolive** โปรแกรมหลัก ควบคุมดราฟ คะแนน และกราฟิกถ่ายทอดสด
+- **EP Studio** แผง RoV Control ใน OBS (กด F10)
+- **Node.js** ที่ EP Studio ต้องใช้ ติดตั้งให้เฉพาะเครื่องที่ยังไม่มี
 
-1. ดาวน์โหลดแล้วเปิด `EsportsProlive-Setup.exe`
-2. เปิดโปรแกรมแล้วเข้าสู่ระบบด้วยบัญชีที่ได้รับจากผู้ดูแล
-3. ครั้งต่อไปอัปเดตได้จากปุ่ม **อัปเดตโปรแกรม** ในโปรแกรม ไม่ต้องโหลดใหม่
+ตัวติดตั้งเปิด WebSocket, Studio Mode และเพิ่ม Docks ใน OBS ให้ แต่**ไม่เพิ่มหรือแก้ซีนของคุณ**
 
-## ติดตั้ง EP Studio
+## วิธีติดตั้ง
 
-1. ติดตั้ง [OBS Studio](https://obsproject.com/download) 33.0.3 ขึ้นไป
-2. ติดตั้ง [Node.js LTS](https://nodejs.org/en/download) โดยใช้โฟลเดอร์ที่ตัวติดตั้งแนะนำ
-3. ปิด OBS แล้วเปิด `EP-Studio-OBS-Setup.exe`
-4. เปิด OBS ไปที่ **Tools > WebSocket Server Settings** แล้วเปิด **Enable WebSocket server** พอร์ต 4455
-5. เปิดโปรแกรม Esports Prolive ค้างไว้ ปิดแล้วเปิด OBS ใหม่ จากนั้นกด **F10**
+1. ติดตั้ง [OBS Studio](https://obsproject.com/download) 33.0.3 ขึ้นไป ถ้ายังไม่มี แล้วปิด OBS
+2. เปิด `EsportsProlive-Setup.exe` แล้วกด **ถัดไป** จนเสร็จ ถ้า Windows ถามสิทธิ์ ให้กด **Yes**
+3. เปิดโปรแกรม Esports Prolive แล้วเข้าสู่ระบบด้วยบัญชีที่ได้รับจากผู้ดูแล
+4. เปิด OBS แล้วกด **F10** เพื่อเปิด EP Studio
+
+ครั้งต่อไปอัปเดตโปรแกรมหลักได้จากปุ่ม **อัปเดตโปรแกรม** ในโปรแกรม
 
 ฟังก์ชันรีเพลย์และ Stinger บางส่วนใน EP Studio ต้องใช้โปรแกรม EP Instant Replay ซึ่งไม่ได้รวมอยู่ในนี้
 
 ## ถ้า Windows เตือนตอนเปิดไฟล์
 
-ไฟล์ติดตั้งยังไม่ได้เซ็นใบรับรองผู้เผยแพร่ Windows จึงอาจขึ้นคำเตือน ให้ดาวน์โหลดจากหน้านี้เท่านั้น และเทียบค่า SHA-256 กับไฟล์ `SHA256SUMS.txt` ในหน้า [Releases](https://github.com/supawitpdt/esportprolive-download/releases/latest) ได้
+ไฟล์ติดตั้งยังไม่ได้เซ็นใบรับรองผู้เผยแพร่ Windows จึงอาจขึ้นคำเตือน ให้ดาวน์โหลดจากหน้านี้เท่านั้น
