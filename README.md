@@ -13,7 +13,7 @@
 ## วิธีติดตั้ง
 
 1. ติดตั้ง [OBS Studio](https://obsproject.com/download) 33.0.3 ขึ้นไป ถ้ายังไม่มี แล้วปิด OBS
-2. เปิด `EsportsProlive-Setup.exe` แล้วกด **ถัดไป** จนเสร็จ ถ้า Windows ถามสิทธิ์ ให้กด **Yes**
+2. เปิด `EsportsProlive-Setup.exe` แล้วกด **ต่อไป** และ **ติดตั้ง** ถ้า Windows ถามสิทธิ์ ให้กด **Yes**
 3. เปิดโปรแกรม Esports Prolive แล้วเข้าสู่ระบบด้วยบัญชีที่ได้รับจากผู้ดูแล
 4. เปิด OBS แล้วกด **F10** เพื่อเปิด EP Studio
 
